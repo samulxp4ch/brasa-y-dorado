@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#221B15">
+  <title>Brasa &amp; Dorado — Asadero | Pollo a la brasa</title>
+  <meta name="description" content="Asadero de pollo a la brasa. Arma tu pedido en línea y continúa por WhatsApp: pollos, combos, acompañamientos y bebidas.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E0A72E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&family=Karla:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#menu">Saltar al menú</a>
+
+  <!-- Aviso de modo demo (js/config.js → demo.activo) -->
+  <div class="demo-banner" id="demo-banner" hidden>
+    <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span data-demo-text>Sitio de demostración: datos y precios de ejemplo.</span></p>
+    <button type="button" class="demo-banner-close" data-demo-dismiss aria-label="Cerrar aviso de demostración">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" data-brand-link>
+        <span class="brand-mark" aria-hidden="true" data-brand-logo>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        </span>
+        <span class="brand-name"><span data-brand-name>Brasa &amp; Dorado</span> <small data-brand-suffix>Asadero</small></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal" data-nav>
+        <ul>
+          <li><a href="#inicio" data-nav-link>Inicio</a></li>
+          <li><a href="#menu" data-nav-link>Menú</a></li>
+          <li><a href="#nosotros" data-nav-link>Nosotros</a></li>
+          <li><a href="#ubicacion" data-nav-link>Ubicación</a></li>
+          <li><a href="#contacto" data-nav-link>Contacto</a></li>
+        </ul>
+        <button type="button" class="btn btn-primary nav-cta" data-open-cart>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          Mi pedido <span class="pill-count" data-cart-count hidden>0</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn cart-btn" data-open-cart aria-label="Abrir mi pedido">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          <span class="pill-count" data-cart-count hidden>0</span>
+        </button>
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú de navegación">
+          <svg class="icon icon-burger" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ PORTADA ============ -->
+    <section class="hero" id="inicio">
+      <img class="hero-img" data-hero-img src="assets/img/hero.jpg" alt="Pollo asado dorado con papas rústicas servido en bandeja de metal" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="kicker"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg><span data-hero-kicker>Asadero · Cocina al carbón</span></p>
+        <h1 data-hero-title>El sabor del carbón,<br><em>hecho para compartir</em></h1>
+        <p class="hero-lead" data-hero-lead>Pollo dorado a la brasa, jugoso por dentro. Arma tu pedido en dos minutos y lo seguimos por WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#menu" data-hero-cta-menu>Ver menú</a>
+          <a class="btn btn-ghost btn-lg" data-hero-cta-maps target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>
+            Cómo llegar
+          </a>
+        </div>
+        <p class="hero-meta" data-hero-meta>Cra. 15 #88-32 · Mar a Dom · 11:00 a. m. – 8:00 p. m.</p>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="overline">Nuestro menú</p>
+          <h2>Pide lo que se te antoje</h2>
+          <p class="section-lead" data-menu-lead>Precios en pesos colombianos. Agrega productos a tu pedido y continúa por WhatsApp.</p>
+        </header>
+      </div>
+      <nav class="menu-chips" aria-label="Categorías del menú">
+        <div class="container chips-row" data-chips></div>
+      </nav>
+      <div class="container" id="menu-root">
+        <noscript><p class="noscript-note">Para ver el menú y armar tu pedido, activa JavaScript en tu navegador.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ NOSOTROS ============ -->
+    <section class="about section section-dark" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="overline overline-gold">Nosotros</p>
+          <h2 data-about-title>Brasa lenta, sazón de barrio</h2>
+          <div class="about-text" data-about-text>
+            <p>Somos un asadero de barrio. Cada pollo se marina con nuestra receta de la casa y se dora lentamente sobre las brasas, sin atajos.</p>
+            <p>Atendemos con gusto a familias, vecinos y oficinas del sector, para almorzar en el local, recoger el pedido o recibirlo a domicilio.</p>
+          </div>
+          <a class="btn btn-gold" href="#menu">Probar el menú
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="about-gallery reveal" data-gallery></div>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN / HORARIOS / CONTACTO ============ -->
+    <section class="location section" id="ubicacion">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="overline">Visítanos</p>
+          <h2>Ubicación y horarios</h2>
+        </header>
+        <div class="location-grid">
+          <article class="info-card reveal" aria-labelledby="loc-dir">
+            <h3 id="loc-dir"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Dónde estamos</h3>
+            <p data-ubic-direccion>Cra. 15 #88-32, Bogotá</p>
+            <p class="muted" data-ubic-referencia>A dos cuadras del parque del barrio.</p>
+            <a class="btn btn-outline btn-sm" data-ubic-maps target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>
+              Abrir en Google Maps
+            </a>
+          </article>
+          <article class="info-card reveal" aria-labelledby="loc-hor">
+            <h3 id="loc-hor"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Horarios</h3>
+            <dl class="hours" data-horarios></dl>
+          </article>
+          <article class="info-card reveal" aria-labelledby="loc-con" id="contacto">
+            <h3 id="loc-con"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Contacto</h3>
+            <ul class="contact-list" data-contacto></ul>
+            <div class="social" data-social></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="brand-line"><span data-brand-name>Brasa &amp; Dorado</span> <small data-brand-suffix>Asadero</small></p>
+        <p class="muted" data-footer-tag>Pollo a la brasa para compartir.</p>
+      </div>
+      <p class="footer-note muted" data-footer-note>Precios y datos de ejemplo en modo demostración.</p>
+      <p class="footer-credit muted" data-footer-credit></p>
+    </div>
+  </footer>
+
+  <!-- ============ CARRITO ============ -->
+  <div class="cart-layer" id="cart-layer" data-cart-layer aria-hidden="true">
+    <div class="scrim" data-close-cart></div>
+    <aside class="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart-head">
+        <h2 id="cart-title">Tu pedido</h2>
+        <button type="button" class="icon-btn" data-close-cart aria-label="Cerrar pedido">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+
+      <div class="cart-items" data-cart-items></div>
+
+      <div class="cart-foot" data-cart-foot hidden>
+        <fieldset class="mode-picker">
+          <legend>Cómo quieres recibirlo</legend>
+          <div class="mode-options">
+            <label class="mode-option">
+              <input type="radio" name="modo" value="domicilio" data-mode>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+              Domicilio
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="modo" value="recoger" data-mode>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Recoger en local
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="totals">
+          <div class="total-row" data-fee-row hidden>
+            <span>Domicilio</span>
+            <strong data-fee-value>Por confirmar</strong>
+          </div>
+          <div class="total-row grand">
+            <span>Subtotal</span>
+            <strong data-subtotal>$ 0</strong>
+          </div>
+        </div>
+
+        <label class="note-field">
+          <span>Nota para el negocio <small>(opcional)</small></span>
+          <textarea data-note rows="2" maxlength="300" placeholder="Ej: sin cebolla, entregar en portería…"></textarea>
+        </label>
+
+        <button type="button" class="btn btn-primary btn-block btn-lg" data-checkout>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path style="fill:currentColor;stroke:none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          <span data-checkout-label>Continuar por WhatsApp</span>
+        </button>
+        <p class="cart-disclaimer" data-cart-disclaimer>Tu pedido se envía por WhatsApp y queda sujeto a la confirmación del negocio.</p>
+
+        <button type="button" class="link-btn" data-clear-cart>Vaciar pedido</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Botón flotante (móvil) -->
+  <button type="button" class="cart-fab" data-open-cart aria-label="Abrir mi pedido">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+    <span class="pill-count" data-cart-count hidden>0</span>
+  </button>
+
+  <!-- ============ VISTA PREVIA DEL MENSAJE (demo) ============ -->
+  <div class="preview-layer" id="preview-layer" data-preview-layer aria-hidden="true">
+    <div class="scrim" data-close-preview></div>
+    <div class="preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+      <header class="preview-head">
+        <h2 id="preview-title">Vista previa del mensaje</h2>
+        <button type="button" class="icon-btn" data-close-preview aria-label="Cerrar vista previa">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+      <p class="preview-note" data-preview-note>Revisa tu pedido: al confirmar se abrirá WhatsApp con el mensaje listo para enviar.</p>
+      <pre class="preview-message" data-preview-message></pre>
+      <div class="preview-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-copy-message>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copiar mensaje
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-confirm-send>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path style="fill:currentColor;stroke:none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          <span data-confirm-label>Confirmar y enviar</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
